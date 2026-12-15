@@ -1,4 +1,4 @@
-name: Vendo arquivos compatilhados entre Steps
+name: Vendo arquivos compatilhados entre Jobs
 
 on:
   push:
